@@ -15,7 +15,6 @@
 
 | 研发状态 | 接口地址                                                   | 方法 | 描述                   |
 |:---------|:-----------------------------------------------------------|:-----|:-----------------------|
-| **F**    | [/recommands/index](QYER-API-RECOMMANDS-INDEX)             | GET  | 首页 |
-| **F**    | [/recommands/entry](QYER-API-RECOMMANDS-ENTRY)             | GET  | 特别推荐(无游记)   |
+| **F**    | [/recommands/index](MIAO-API-RECOMMANDS-INDEX)             | GET  | 首页 |
 
 ### 搜索
